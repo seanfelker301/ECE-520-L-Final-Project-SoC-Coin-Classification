@@ -39,27 +39,27 @@ In this project, a System on Chip (SoC) is implemented that can classify a coin 
 # System Architecture & Methodology
 - Programmable Logic (Verilog): An image processing pipeline that performs the RGB to grayscale, thresholding, and pixel counting operations on an incoming image pixel stream.
 - Processing System (C): Streams image pixels to the PL, classifies the coin based on the black pixel count which is output from the PL.
-- ![Vivado SoC Block Diagram](./Screenshots/coin_class_bd.png)
+![Vivado SoC Block Diagram](./Screenshots/coin_class_bd.png)
 
 # Programmable Logic (PL): Image Processing Pipeline
 - Input: 24-bit RGB pixel.
 - Output: 8-bit grayscale and 8-bit threshold pixels.
 - Output: Counts the number of black and white pixels in the thresholded image.
-- ![PL Diagram](./Screenshots/pl_bd.png)
+![PL Diagram](./Screenshots/pl_bd.png)
 
   ## RGB to Grayscale Pixel Conversion
   - Input: 24-bit RGB pixel {[23:16] red value, [15:8] green value, [7:0] blue value}.
   - Output: 8-bit grayscale pixel.
   - Performs the grayscale conversion formula on the incoming RGB pixel: Grayscale value = 0.299(red) + 0.5876(green) + 0.1148(blue)
   - To weight the formula for an 8-bit value, multiply by 255: Grayscale value = 77(red) + 150(green) + 29(blue)
-  - ![RGB to Grayscale](./Screenshots/penny_grayscale.png)
+  ![RGB to Grayscale](./Screenshots/penny_grayscale.png)
 
   ## Image Thresholding
   - Input: 8-bit grayscale pixel (0-255).
   - Output: 8-bit thresholded pixel (0 or 255).
   - This module receives the grayscale pixel and thresholds it. Pixels above the threshold are set to white (255), while pixels below the threshold are set to black (0).
   - Thresholding separates the darker shade foreground (coin) from the white background.
-  - ![Threshold Image](./Screenshots/penny_threshold.png)
+  ![Threshold Image](./Screenshots/penny_threshold.png)
 
   ## Pixel Counter
   - Input: 8-bit thresholded pixel
@@ -69,8 +69,8 @@ In this project, a System on Chip (SoC) is implemented that can classify a coin 
 
   ## PL Verification
   - To verify the image processing pipeline, the image_to_hex.py program converts a test image to its list of 24-bit pixel RGB values in raster order as a .hex file. This file can be read by the Verilog testbench to stream the entire image's pixels to the pipeline. The output pixels at the grayscale conversion and the thresholding module are captured as .hex files. The show_result.py program displays the original, grayscale, and threshold images side by side.
-  - ![Image Processing Results: Penny](./Screenshots/penny_comparison.png)
-  - ![Image Processing Results: Quarter](./Screenshots/quarter_comparison.png)
+  ![Image Processing Results: Penny](./Screenshots/penny_comparison1.png)
+  ![Image Processing Results: Quarter](./Screenshots/quarter_comparison1.png)
   ## PL AXI IP 
   - The full image processing pipeline is packaged as a custom AXI4-Lite IP block. Registers are made for the control signals, pixel input, threshold value, and software reset. Readable registers are made to get the black and white pixel counts, pixel status, and the grayscale & threshold pixel outputs.
   - To test the AXI IP, I wrote a testbench to supply the PL with input pixels using AXI writes. Then I verified that the correct pixel output was seen at the grayscale and threshold stages using AXI reads. I also verified that the correct counts for black & white pixels could be read from the registers
@@ -113,7 +113,7 @@ In this project, a System on Chip (SoC) is implemented that can classify a coin 
 | [11820, 14919)    | Nickel     |
 | [14919, 172800]   | Quarter    |
 
-- ![Vitis serial terminal](./Screenshots/vitis_serial_terminal.png)
+![Vitis serial terminal](./Screenshots/vitis_serial_terminal.png)
 
 # Conclusions
 - The system works to classify coins based on their size, but it is important for coin images to be taken with a fixed camera position and zoom.
@@ -127,23 +127,23 @@ In this project, a System on Chip (SoC) is implemented that can classify a coin 
 
 # How to Run the Full SoC on the Zybo Z7-10 using Vitis
 1. Take pictures of coins with camera about 15 inches above the coin, 5x zoom on iPhone, white paper background
-- ![Coin Picture](./Screenshots/penny2.jpg)
+![Coin Picture](./Screenshots/penny2.jpg)
 2. Run the image_to_hex.py program to convert the coin image to its hex file. Note of the width, height, input & output file name parameters.
 - example command prompt: python image_to_hex.py penny2.jpg --width 360 --height 480 --out penny_in.hex --info penny_info.txt
 3. Run the hex_to_c_array.py program to convert the hex file to a C array. The #ifndef & #define lines at the top of the C file must be edited to a unique name if multiple C arrays are added to the Vitis project in this manner.
 - example command prompt: python hex_to_c_arrray.py penny_in.hex penny_pixels.h penny_pixels
-- ![Python commands](./Screenshots/python_scripts_demo.png)
+![Python commands](./Screenshots/python_scripts_demo.png)
 4. Add the generated .h files to the Vitis project
-- ![Vitis files](./Screenshots/vitis_include_files.png)
+![Vitis files](./Screenshots/vitis_include_files.png)
 5. Run the Vitis project and stream images using the serial terminal menu commands
 
 # How to Run the Image Processing Pipeline Testbench
 1. Take pictures of coins with camera about 15 inches above the coin, 5x zoom on iPhone, white paper background
-- ![Coin Picture](./Screenshots/penny2.jpg)
+![Coin Picture](./Screenshots/penny2.jpg)
 2. Run the image_to_hex.py program to convert the coin image to its hex file. Note of the width, height, input & output file name parameters.
 - example command prompt: python image_to_hex.py penny2.jpg --width 360 --height 480 --out penny_in.hex --info penny_info.txt
 3. Open the coin_class_Vivado project. Open the tb_image_process.v file & edit the file path parameters to match the hex and txt files that were generated
-- ![File Path Parameters](./Screenshots/tb_image_process_params.png)
+![File Path Parameters](./Screenshots/tb_image_process_params.png)
 4. Copy the hex and txt files to the Vivado simulation folder: ECE-520-L-Final-Project-SoC-Coin-Classification\coin_class_Vivado\coin_class_Vivado.sim\sim_image_process\behav\xsim
 5. Run the simulation for the tb_image_process.v testbench.
 6. Copy the output grayscale and threshold hex files generated by the simulation to the python folder.
