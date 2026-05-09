@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Fri May  8 22:06:00 2026
+# Process ID: 18036
+# Current directory: C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_soc
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent11648 C:\ECE_520\Final_Project\ECE-520-L-Final-Project-SoC-Coin-Classification\coin_class_soc\coin_class_soc.xpr
+# Log file: C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_soc/vivado.log
+# Journal file: C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_soc\vivado.jou
+# Running On: DESKTOP-8UOUPS4, OS: Windows, CPU Frequency: 1896 MHz, CPU Physical cores: 4, Host memory: 17031 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_soc/coin_class_soc.xpr
+update_compile_order -fileset sources_1
+open_bd_design {C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_soc/coin_class_soc.srcs/sources_1/bd/coin_class_soc_bd/coin_class_soc_bd.bd}
+open_run impl_1
+report_utilization -name utilization_1
+close_design
+close_project
+open_project C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.xpr
+update_compile_order -fileset sources_1
+launch_simulation -simset [get_filesets sim_rgb_to_grayscale ]
+open_wave_config C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/tb_rgb_to_grayscale_behav.wcfg
+source tb_rgb_to_grayscale.tcl
+close_sim
+current_fileset -simset [ get_filesets sim_image_process ]
+launch_simulation -simset [get_filesets sim_image_process ]
+open_wave_config C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/tb_image_process_behav.wcfg
+source tb_image_process.tcl
+close_sim

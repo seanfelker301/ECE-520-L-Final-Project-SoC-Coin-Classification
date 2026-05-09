@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_image_process_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_image_process" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="3,456.270001 us"></ZoomEndTime>
+      <Cursor1Time time="3,456.270000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="129"></NameColumnWidth>
+      <ValueColumnWidth column_width="87"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="35" />
+   <wvobject fp_name="/tb_image_process/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/pix_in" type="array">
+      <obj_property name="ElementShortName">pix_in[23:0]</obj_property>
+      <obj_property name="ObjectShortName">pix_in[23:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/valid_in" type="logic">
+      <obj_property name="ElementShortName">valid_in</obj_property>
+      <obj_property name="ObjectShortName">valid_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/image_start" type="logic">
+      <obj_property name="ElementShortName">image_start</obj_property>
+      <obj_property name="ObjectShortName">image_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/threshold" type="array">
+      <obj_property name="ElementShortName">threshold[7:0]</obj_property>
+      <obj_property name="ObjectShortName">threshold[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/white_count" type="array">
+      <obj_property name="ElementShortName">white_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">white_count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/black_count" type="array">
+      <obj_property name="ElementShortName">black_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">black_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/image_done" type="logic">
+      <obj_property name="ElementShortName">image_done</obj_property>
+      <obj_property name="ObjectShortName">image_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/debug_gray_pixel" type="array">
+      <obj_property name="ElementShortName">debug_gray_pixel[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_gray_pixel[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/debug_thresh_pixel" type="array">
+      <obj_property name="ElementShortName">debug_thresh_pixel[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_thresh_pixel[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/debug_gray_valid" type="logic">
+      <obj_property name="ElementShortName">debug_gray_valid</obj_property>
+      <obj_property name="ObjectShortName">debug_gray_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/debug_thresh_valid" type="logic">
+      <obj_property name="ElementShortName">debug_thresh_valid</obj_property>
+      <obj_property name="ObjectShortName">debug_thresh_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/init_i" type="array">
+      <obj_property name="ElementShortName">init_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">init_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/out_idx" type="array">
+      <obj_property name="ElementShortName">out_idx[31:0]</obj_property>
+      <obj_property name="ObjectShortName">out_idx[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/out_idx2" type="array">
+      <obj_property name="ElementShortName">out_idx2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">out_idx2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/img_width_i" type="array">
+      <obj_property name="ElementShortName">img_width_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">img_width_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/img_height_i" type="array">
+      <obj_property name="ElementShortName">img_height_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">img_height_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/total_pixels" type="array">
+      <obj_property name="ElementShortName">total_pixels[31:0]</obj_property>
+      <obj_property name="ObjectShortName">total_pixels[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/fd_info" type="array">
+      <obj_property name="ElementShortName">fd_info[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fd_info[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/fd_out" type="array">
+      <obj_property name="ElementShortName">fd_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fd_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/fd_out2" type="array">
+      <obj_property name="ElementShortName">fd_out2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fd_out2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/scan_ret" type="array">
+      <obj_property name="ElementShortName">scan_ret[31:0]</obj_property>
+      <obj_property name="ObjectShortName">scan_ret[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/row" type="array">
+      <obj_property name="ElementShortName">row[31:0]</obj_property>
+      <obj_property name="ObjectShortName">row[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/col" type="array">
+      <obj_property name="ElementShortName">col[31:0]</obj_property>
+      <obj_property name="ObjectShortName">col[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/pix_idx" type="array">
+      <obj_property name="ElementShortName">pix_idx[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pix_idx[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/IMAGE_WIDTH" type="array">
+      <obj_property name="ElementShortName">IMAGE_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">IMAGE_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/IMAGE_HEIGHT" type="array">
+      <obj_property name="ElementShortName">IMAGE_HEIGHT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">IMAGE_HEIGHT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/NUM_PIXELS" type="array">
+      <obj_property name="ElementShortName">NUM_PIXELS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NUM_PIXELS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/MAX_PIXELS" type="array">
+      <obj_property name="ElementShortName">MAX_PIXELS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MAX_PIXELS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/INPUT_HEX" type="array">
+      <obj_property name="ElementShortName">INPUT_HEX[95:0]</obj_property>
+      <obj_property name="ObjectShortName">INPUT_HEX[95:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/INFO_FILE" type="array">
+      <obj_property name="ElementShortName">INFO_FILE[111:0]</obj_property>
+      <obj_property name="ObjectShortName">INFO_FILE[111:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/OUTPUT_GRAY_HEX" type="array">
+      <obj_property name="ElementShortName">OUTPUT_GRAY_HEX[143:0]</obj_property>
+      <obj_property name="ObjectShortName">OUTPUT_GRAY_HEX[143:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process/OUTPUT_THRESH_HEX" type="array">
+      <obj_property name="ElementShortName">OUTPUT_THRESH_HEX[159:0]</obj_property>
+      <obj_property name="ObjectShortName">OUTPUT_THRESH_HEX[159:0]</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,10 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.sim/sim_image_process/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sim_image_process/new/tb_image_process.v,1777800142,verilog,,,,tb_image_process,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sources_1/new/image_process.v,1778306702,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sources_1/new/pixel_counter.v,,image_process,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sources_1/new/pixel_counter.v,1777785562,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sources_1/new/rgb_to_grayscale.v,,pixel_counter,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sources_1/new/rgb_to_grayscale.v,1777784355,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sources_1/new/simple_threshold.v,,rgb_to_grayscale,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sources_1/new/simple_threshold.v,1777790758,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_Vivado/coin_class_Vivado.srcs/sim_image_process/new/tb_image_process.v,,simple_threshold,,,,,,,,

@@ -1,0 +1,32 @@
+PENNY----------------------------
+python image_to_hex.py penny.jpg --width 360 --height 480 --out penny_in.hex --info penny_info.txt
+python image_to_hex.py penny2.jpg --width 360 --height 480 --out penny_in.hex --info penny_info.txt
+python image_to_hex.py penny4.jpg --width 360 --height 480 --out penny_in.hex --info penny_info.txt
+python show_result.py --input penny_in.hex --info penny_info.txt --save penny_comparison.png
+python hex_to_c_arrray.py penny_in.hex penny_pixels.h penny_pixels
+
+QUARTER----------------------------
+python image_to_hex.py quarter2.jpg --width 360 --height 480 --out quarter_in.hex --info quarter_info.txt
+python image_to_hex.py quarter4.jpg --width 360 --height 480 --out quarter_in.hex --info quarter_info.txt
+python show_result.py --input quarter_in.hex --info quarter_info.txt --save quarter_comparison.png
+python hex_to_c_arrray.py quarter_in.hex quarter_pixels.h quarter_pixels
+
+NICKEL----------------------------
+python image_to_hex.py nickel2.jpg --width 360 --height 480 --out nickel_in.hex --info nickel_info.txt
+python image_to_hex.py nickel4.jpg --width 360 --height 480 --out nickel_in.hex --info nickel_info.txt
+python show_result.py --input nickel_in.hex --info nickel_info.txt --save nickel_comparison.png
+python hex_to_c_arrray.py nickel_in.hex nickel_pixels.h nickel_pixels
+
+DIME----------------------------
+python image_to_hex.py dime2.jpg --width 360 --height 480 --out dime_in.hex --info dime_info.txt
+python image_to_hex.py dime4.jpg --width 360 --height 480 --out dime_in.hex --info dime_info.txt
+python show_result.py --input dime_in.hex --info dime_info.txt --save dime_comparison.png
+python hex_to_c_arrray.py dime_in.hex dime_pixels.h dime_pixels
+
+
+
+
+
+
+
+python image_to_hex.py black_test.jpg --width 360 --height 480 --out black_test_in.hex --info black_test_info.txt

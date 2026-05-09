@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_image_process_v1_0_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_image_process_v1_0" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="6,395.001 ns"></ZoomEndTime>
+      <Cursor1Time time="2,570.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="243"></NameColumnWidth>
+      <ValueColumnWidth column_width="79"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="43" />
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_aclk" type="logic">
+      <obj_property name="ElementShortName">s00_axi_aclk</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_aresetn" type="logic">
+      <obj_property name="ElementShortName">s00_axi_aresetn</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_awaddr" type="array">
+      <obj_property name="ElementShortName">s00_axi_awaddr[5:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awaddr[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_awprot" type="array">
+      <obj_property name="ElementShortName">s00_axi_awprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_awvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_awvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_awready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_awready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_awready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_wstrb" type="array">
+      <obj_property name="ElementShortName">s00_axi_wstrb[3:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wstrb[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_wvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_wvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_wready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_wready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_bresp" type="array">
+      <obj_property name="ElementShortName">s00_axi_bresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_bvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_bvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_bready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_bready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_bready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_araddr" type="array">
+      <obj_property name="ElementShortName">s00_axi_araddr[5:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_araddr[5:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_arprot" type="array">
+      <obj_property name="ElementShortName">s00_axi_arprot[2:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_arprot[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_arvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_arvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_arvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_arready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_arready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_arready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_rresp" type="array">
+      <obj_property name="ElementShortName">s00_axi_rresp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_rresp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_rvalid" type="logic">
+      <obj_property name="ElementShortName">s00_axi_rvalid</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_rvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_rready" type="logic">
+      <obj_property name="ElementShortName">s00_axi_rready</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_rready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_wdata" type="array">
+      <obj_property name="ElementShortName">s00_axi_wdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_wdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/axi_read_data" type="array">
+      <obj_property name="ElementShortName">axi_read_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_read_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/s00_axi_rdata" type="array">
+      <obj_property name="ElementShortName">s00_axi_rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">s00_axi_rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/AXI_CLK_PERIOD" type="array">
+      <obj_property name="ElementShortName">AXI_CLK_PERIOD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">AXI_CLK_PERIOD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/C_S00_AXI_DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_S00_AXI_DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_S00_AXI_DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/C_S00_AXI_ADDR_WIDTH" type="array">
+      <obj_property name="ElementShortName">C_S00_AXI_ADDR_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">C_S00_AXI_ADDR_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/axi_read_data" type="array">
+      <obj_property name="ElementShortName">axi_read_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_read_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/sys_rst" type="logic">
+      <obj_property name="ElementShortName">sys_rst</obj_property>
+      <obj_property name="ObjectShortName">sys_rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/valid_in" type="logic">
+      <obj_property name="ElementShortName">valid_in</obj_property>
+      <obj_property name="ObjectShortName">valid_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/image_start" type="logic">
+      <obj_property name="ElementShortName">image_start</obj_property>
+      <obj_property name="ObjectShortName">image_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/threshold" type="array">
+      <obj_property name="ElementShortName">threshold[7:0]</obj_property>
+      <obj_property name="ObjectShortName">threshold[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/white_count" type="array">
+      <obj_property name="ElementShortName">white_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">white_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/black_count" type="array">
+      <obj_property name="ElementShortName">black_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">black_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/debug_gray_pixel" type="array">
+      <obj_property name="ElementShortName">debug_gray_pixel[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_gray_pixel[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/debug_thresh_pixel" type="array">
+      <obj_property name="ElementShortName">debug_thresh_pixel[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_thresh_pixel[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/debug_gray_valid" type="logic">
+      <obj_property name="ElementShortName">debug_gray_valid</obj_property>
+      <obj_property name="ObjectShortName">debug_gray_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/debug_thresh_valid" type="logic">
+      <obj_property name="ElementShortName">debug_thresh_valid</obj_property>
+      <obj_property name="ObjectShortName">debug_thresh_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/image_done" type="logic">
+      <obj_property name="ElementShortName">image_done</obj_property>
+      <obj_property name="ObjectShortName">image_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/image_done_reg" type="logic">
+      <obj_property name="ElementShortName">image_done_reg</obj_property>
+      <obj_property name="ObjectShortName">image_done_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/debug_gray_pixel_reg" type="array">
+      <obj_property name="ElementShortName">debug_gray_pixel_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_gray_pixel_reg[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/debug_thresh_pixel_reg" type="array">
+      <obj_property name="ElementShortName">debug_thresh_pixel_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">debug_thresh_pixel_reg[7:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/debug_gray_valid_reg" type="logic">
+      <obj_property name="ElementShortName">debug_gray_valid_reg</obj_property>
+      <obj_property name="ObjectShortName">debug_gray_valid_reg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_image_process_v1_0/DUT/image_process_v1_0_S00_AXI_inst/debug_thresh_valid_reg" type="logic">
+      <obj_property name="ElementShortName">debug_thresh_valid_reg</obj_property>
+      <obj_property name="ObjectShortName">debug_thresh_valid_reg</obj_property>
+   </wvobject>
+</wave_config>

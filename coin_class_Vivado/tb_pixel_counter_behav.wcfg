@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_pixel_counter_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_pixel_counter" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="10,918.333 ns"></ZoomStartTime>
+      <ZoomEndTime time="12,564.334 ns"></ZoomEndTime>
+      <Cursor1Time time="12,230.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="129"></NameColumnWidth>
+      <ValueColumnWidth column_width="95"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="9" />
+   <wvobject fp_name="/tb_pixel_counter/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pixel_counter/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pixel_counter/valid_in" type="logic">
+      <obj_property name="ElementShortName">valid_in</obj_property>
+      <obj_property name="ObjectShortName">valid_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pixel_counter/pix_in" type="array">
+      <obj_property name="ElementShortName">pix_in[7:0]</obj_property>
+      <obj_property name="ObjectShortName">pix_in[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pixel_counter/image_start" type="logic">
+      <obj_property name="ElementShortName">image_start</obj_property>
+      <obj_property name="ObjectShortName">image_start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pixel_counter/white_count" type="array">
+      <obj_property name="ElementShortName">white_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">white_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pixel_counter/black_count" type="array">
+      <obj_property name="ElementShortName">black_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">black_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pixel_counter/image_done" type="logic">
+      <obj_property name="ElementShortName">image_done</obj_property>
+      <obj_property name="ObjectShortName">image_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pixel_counter/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+</wave_config>

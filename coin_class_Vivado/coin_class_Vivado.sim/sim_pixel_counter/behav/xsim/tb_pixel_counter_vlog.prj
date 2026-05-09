@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../coin_class_Vivado.srcs/sources_1/new/pixel_counter.v" \
+"../../../../coin_class_Vivado.srcs/sim_pixel_counter/new/tb_pixel_counter.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

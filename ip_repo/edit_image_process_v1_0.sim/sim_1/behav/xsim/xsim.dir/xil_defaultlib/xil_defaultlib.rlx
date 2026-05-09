@@ -1,0 +1,12 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/edit_image_process_v1_0.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/image_process.v,1777807815,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/image_process_v1_0.v,,image_process,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/image_process_v1_0.v,1777869319,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/image_process_v1_0_S00_AXI.v,,image_process_v1_0,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/image_process_v1_0_S00_AXI.v,1777869289,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/pixel_counter.v,,image_process_v1_0_S00_AXI,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/pixel_counter.v,1777807473,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/rgb_to_grayscale.v,,pixel_counter,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/rgb_to_grayscale.v,1777807493,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/simple_threshold.v,,rgb_to_grayscale,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/simple_threshold.v,1777807503,verilog,,C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/tb_image_process_v1_0.v,,simple_threshold,,,,,,,,
+C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/ip_repo/image_process_1_0/hdl/tb_image_process_v1_0.v,1777875555,verilog,,,,tb_image_process_v1_0,,,,,,,,

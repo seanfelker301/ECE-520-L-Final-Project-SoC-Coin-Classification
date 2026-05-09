@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sun May  3 23:38:34 2026
+# Process ID: 4264
+# Current directory: C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_soc/coin_class_soc.runs/synth_1
+# Command line: vivado.exe -log coin_class_soc_bd_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source coin_class_soc_bd_wrapper.tcl
+# Log file: C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_soc/coin_class_soc.runs/synth_1/coin_class_soc_bd_wrapper.vds
+# Journal file: C:/ECE_520/Final_Project/ECE-520-L-Final-Project-SoC-Coin-Classification/coin_class_soc/coin_class_soc.runs/synth_1\vivado.jou
+# Running On: DESKTOP-8UOUPS4, OS: Windows, CPU Frequency: 1896 MHz, CPU Physical cores: 4, Host memory: 17031 MB
+#-----------------------------------------------------------
+source coin_class_soc_bd_wrapper.tcl -notrace

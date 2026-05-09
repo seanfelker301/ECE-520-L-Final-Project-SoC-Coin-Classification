@@ -1,0 +1,14 @@
+quarter2: [tb] Black pixels: 16728 [tb] White pixels: 156072
+nickel2: [tb] Black pixels: 13109 [tb] White pixels: 159691
+penny2: [tb] Black pixels: 10530 [tb] White pixels: 162270
+dime2: [tb] Black pixels: 8758 [tb] White pixels: 164042
+
+classification: 
+(8758 + 10530) / 2 = 9644
+(10530 + 13109) / 2 = 11820
+(13109 + 16728) / 2 = 14919
+
+black_count < 9644 			-> dime
+9644 <= black_count < 11820		-> penny
+11820 <= black_count < 14919 		-> nickel
+black_count > 14919 			-> Quarter
